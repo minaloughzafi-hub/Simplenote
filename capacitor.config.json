@@ -1,0 +1,6 @@
+{
+  "appId": "com.notebook.app",
+  "appName": "دفتر الملاحظات",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}

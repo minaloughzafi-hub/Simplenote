@@ -1,0 +1,13 @@
+{
+  "name": "دفتر الملاحظات",
+  "short_name": "الدفتر",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FBF6E6",
+  "theme_color": "#0B3B2E",
+  "icons": [
+    { "src": "icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
